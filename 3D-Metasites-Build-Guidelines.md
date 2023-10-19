@@ -1,10 +1,10 @@
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/main/Docs/Images/guidelines-6.png" width="256">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-6.png" width="256">
 
 You would need to prepare the game build for upload, adhering to the following guidelines. In addition, the upload process is automated so ensure the folders are structured as described.
 
 # Starter Project
 
-It is highly recommended to use the [starter project](fsdf) provided to ensure maximum compatibility with our servers and user experience consistency. It comes bundled with two types of players, a basic HUD, control scheme and basic interaction, so you can focus on your scene.
+It is highly recommended to use the [starter project](https://github.com/80lv/3D-Metasites-Starter-Project/wiki/3D-Metasites-Starter-Project) provided to ensure maximum compatibility with our servers and user experience consistency. It comes bundled with two types of players, a basic HUD, control scheme and basic interaction, so you can focus on your scene.
 
 # Build
 
@@ -24,11 +24,11 @@ It is highly recommended to use the [starter project](fsdf) provided to ensure m
 > [!IMPORTANT]
 > If you disable any plugins, restart your project and create a build to ensure everything still works well. If something is broken, re-enable some plugin(s) you disabled and try again.
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/main/Docs/Images/guidelines-1.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-1.png" width="800">
 
 Once you’ve tested your build and are happy with it, please note that by default, the build .EXE will be contained in a folder named “Windows”. Example:
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/main/Docs/Images/guidelines-2.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-2.png" width="800">
 
 Rename this folder from “Windows” to “Build”.
 
@@ -45,7 +45,7 @@ Rename this folder from “Windows” to “Build”.
 
 All these files and folders should be inside a folder named “Media”. Example:
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/main/Docs/Images/guidelines-3.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-3.png" width="800">
 
 # Final Folder
 
@@ -55,7 +55,7 @@ At the end, the final shareable zip should contain 2 folders:
 
 Zip this entire folder and prepare a download link.
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/main/Docs/Images/guidelines-4.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-4.png" width="800">
 
 # Upload Process
 
@@ -64,7 +64,7 @@ Phew! Now you are ready to upload!
 2. Fill out the form.
 3. Sit back and relax, we’ll get back to you!
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/main/Docs/Images/guidelines-5.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-5.png" width="800">
 
 # Legal Agreement
 
@@ -88,4 +88,4 @@ It is important to keep the executable size as small as possible to crank out th
 **Thank you from the team at 80 Level.
  You can reach out to [dev@80.lv](mailto:dev@80.lv) if you have questions.**
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/main/Docs/Images/guidelines-6.png" width="256">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-6.png" width="256">
