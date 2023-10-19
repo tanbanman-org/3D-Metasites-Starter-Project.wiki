@@ -2,3 +2,4 @@ Welcome to the 3D Metasites! Here you'll find information about submitting your 
 
 ## Pages
 - [3D Metasites Build Guidelines](https://github.com/80lv/3D-Metasites-Starter-Project/wiki/3D-Metasites-Build-Guidelines)
+- [3D Metasites Starter Project](https://github.com/80lv/3D-Metasites-Starter-Project/wiki/3D-Metasites-Starter-Project)
