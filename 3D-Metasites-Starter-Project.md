@@ -4,8 +4,8 @@ This project is a good starting point for your experiences that are to be publis
 
 It's super easy to integrate your experience with this project.
 
-1. Grab the repo here: https://github.com/80lv/3D-Metasites-Starter-Project/tree/main
-2. Head to **Project** folder. Open the .uproject file in Unreal Engine 5.1.
+1. Grab the project here: https://github.com/80lv/3D-Metasites-Starter-Project
+2. Open it in Unreal Engine 5.1.
 3. Head over to **Content > Levels** and right-click on **MainLevel.** Select **Asset Actions > Migrate...**
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-1.png" width="800">
