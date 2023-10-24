@@ -1,4 +1,8 @@
-This project is a good starting point for your experiences that are to be published to 80 Level 3D Metasites. It is built in Unreal Engine 5.1 and comes with a short collection of useful assets and functionality.
+This project is a good starting point for your experiences that are to be published to 80 Level 3D Metasites. It is built in Unreal Engine 5.1 and comes bundled with the following goodies:
+1. 2 types of player pawns: Walking pawn and flying pawn
+2. Basic HUD with pointer and controls menu
+3. Screen-pointer click-based interactables
+4. Demo level
 
 # Setup
 
