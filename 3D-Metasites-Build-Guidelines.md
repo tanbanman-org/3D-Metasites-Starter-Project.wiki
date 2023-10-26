@@ -6,6 +6,9 @@ You would need to prepare the game build for upload, adhering to the following g
 
 It is highly recommended to use the [starter project](https://github.com/80lv/3D-Metasites-Starter-Project/wiki/3D-Metasites-Starter-Project) provided to ensure maximum compatibility with our servers and user experience consistency. It comes bundled with two types of players, a basic HUD, control scheme and basic interaction, so you can focus on your scene.
 
+> [!NOTE]
+> In case you already have a completed project, it is still possible to integrate this project with yours if you so wish. Check out the [relevant section in the wiki](https://github.com/80lv/3D-Metasites-Starter-Project/wiki/3D-Metasites-Starter-Project#existing-project).
+
 # Build
 
 1. .EXE build for 64-bit Windows, supporting full screen mode. Ensure it’s a **“Shipping”** build (and not “Development” etc.)
