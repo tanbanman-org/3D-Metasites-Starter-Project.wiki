@@ -87,13 +87,15 @@ Also, there's a SpringArm component (with a Camera) that adds a small smoothing 
 
 ## BP_WalkingPawn
 
-This pawn has some extra functionality.
+The **Event Graph** is similar to BP_FloatingPawn, and there's the *SpringArm* component with the smoothing lag.
+But this pawn also has some extra functionality.
 
-The **Event Graph** is similar to BP_FloatingPawn. There's a *SpringArm* component here also with the smoothing lag. In the **Input Graph**, we process the jump input, which is specific only to this pawn.
+Two view modes are available for this pawn, a third-person view (default) and a first-person view. They are controlled by the boolean **IsFirstPerson?** which, among other places, is used in the **Construction Script** to setup the default view. You can also modify the following variables to set the camera location and behaviour: **SpringArmLengthFirstPerson**, **SpringArmLengthThirdPerson**, **CameraOffsetFirstPerson** and **CameraOffsetThirdPerson**. Try changing the values to see their effect.
+
+In the **Input Graph**, we process the jump input, which is specific only to this pawn. We also process another input to toggle between first-person and third-person view.
 
 > [!NOTE]
-> This pawn also has an empty Mesh component. This works for a first-person view, but you want a third-person view, you can add your skeletal mesh to this component and increase the SpringArm's arm length to pull back the camera.
-
+> If you only always need the first-person view, set **IsFirstPerson?** to true and clear out the _Skeletal Mesh Asset_ and _Anim Class_ values from the _Mesh_ component. You can also completely remove the folder **Content/Characters**.
 
 # 2. Input
 
