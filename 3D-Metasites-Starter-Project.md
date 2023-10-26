@@ -5,7 +5,11 @@ This project is a good starting point for your experiences that are to be publis
 4. Demo level
 
 Demo GIF:
+
 ![demo](https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starterproject.gif)
+
+# Try It Yourself
+You can play through the demo level on the [80 Level cloud](https://80.lv/cgs/3d-metasites-starter-project).
 
 # Setup
 
