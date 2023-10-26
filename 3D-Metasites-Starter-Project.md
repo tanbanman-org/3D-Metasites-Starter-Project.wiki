@@ -4,6 +4,7 @@ This project is a good starting point for your experiences that are to be publis
 3. Screen-pointer click-based interactables
 4. Demo level
 
+Demo GIF:
 ![demo](https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starterproject.gif)
 
 # Setup
