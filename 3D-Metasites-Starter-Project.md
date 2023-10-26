@@ -14,7 +14,7 @@ You can play through the demo level on the [80 Level cloud](https://80.lv/cgs/3d
 # Setup
 Grab the project here: https://github.com/80lv/3D-Metasites-Starter-Project
 
-## Clean Slate
+## Clean slate
 Open the project. You can now start creating your experience. Import assets, make new levels, add/modify the blueprints to craft your intended experience.
 
 ## Existing project
