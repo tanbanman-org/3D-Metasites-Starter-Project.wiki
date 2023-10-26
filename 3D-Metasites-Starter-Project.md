@@ -12,25 +12,27 @@ Demo GIF:
 You can play through the demo level on the [80 Level cloud](https://80.lv/cgs/3d-metasites-starter-project).
 
 # Setup
+Grab the project here: https://github.com/80lv/3D-Metasites-Starter-Project
 
-It's super easy to integrate your experience with this project.
+## Clean Slate
+Open the project. You can now start creating your experience. Import assets, make new levels, add/modify the blueprints to craft your intended experience.
 
-1. Grab the project here: https://github.com/80lv/3D-Metasites-Starter-Project
-2. Open it in Unreal Engine 5.1.
-3. Head over to **Content > Levels** and right-click on **MainLevel.** Select **Asset Actions > Migrate...**
+## Existing project
+In case you already have a completed project, it's super easy to integrate your experience with this project:
+1. Open the project in Unreal Engine 5.1.
+2. Head over to **Content > Levels** and right-click on **MainLevel.** Select **Asset Actions > Migrate...**
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-1.png" width="800">
 
-4. Make sure everything under the Game folder is selected, and nothing under the Engine folder. Click OK.
+3. Make sure everything under the Game folder is selected, and nothing under the Engine folder. Click OK.
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-2.png" width="800">
 
-5. Browse to your experience and select the **Content** folder. Bear in mind, the migrate tool will replicate this project's folder structure in your project, which means folders with the same name will get merged. So, if your project already has a folder named **Blueprints**, this project's **Blueprints** assets will also get added to it. This is usually okay.
-6. You are now ready to use the starter project in your experience!
+4. Browse to your experience and select the **Content** folder. Bear in mind, the migrate tool will replicate this project's folder structure in your project, which means folders with the same name will get merged. So, if your project already has a folder named **Blueprints**, this project's **Blueprints** assets will also get added to it. This is usually okay.
+5. You are now ready to use the starter project in your experience!
 
 # Get Started
-
-1. Open your experience's project. Head over to the **Project Settings.**
+1. Head over to **Project Settings.**
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-3.png" width="600">
 
