@@ -40,7 +40,7 @@ Rename this folder from “Windows” to “Build”.
 > [!WARNING]
 > All images here should be png or jpg, or they will get ignored by the upload process.
 
-1. In a file named “Details.txt”, the title and description of the project, the artist’s name and website.
+1. In a file named “Details.txt”, the title and description _(max 300 characters)_ of the project, the artist’s name and website.
 2. Artist logo image - 100x100 png or jpg
 3. 4-6 screenshots - 1920x1080 (16:9, png or jpg). Put them in a folder named “Screenshots”.
 4. Page background image - 3840x2160 (16:9, png or jpg)
