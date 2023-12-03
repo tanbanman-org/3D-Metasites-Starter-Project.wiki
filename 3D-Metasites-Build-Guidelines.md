@@ -13,6 +13,8 @@ It is highly recommended to use the [starter project](https://github.com/80lv/3D
 
 1. .EXE build for 64-bit Windows, supporting full screen mode. Ensure it’s a **“Shipping”** build (and not “Development” etc.)
 
+> <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-7.png" width="600">
+>
 > 1. How to create an .exe file: https://www.youtube.com/watch?v=BLXhZTK4HkY&ab_channel=UnrealEngine5Tutorials
 > 2. More settings: https://docs.unrealengine.com/5.1/en-US/packaging-unreal-engine-projects/
 > 3. Windows SDK errors (if any): https://www.youtube.com/watch?v=EoIdyhjW9e0&ab_channel=UnrealEngine5Tutorials
