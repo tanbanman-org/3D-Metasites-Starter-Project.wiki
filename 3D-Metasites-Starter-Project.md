@@ -104,7 +104,11 @@ Two view modes are available for this pawn, a third-person view (default) and a 
 In the **Input Graph**, we process the jump input, which is specific only to this pawn. We also process another input to toggle between first-person and third-person view.
 
 > [!NOTE]
-> If you only always need the first-person view, set **IsFirstPerson?** to true and clear out the _Skeletal Mesh Asset_ and _Anim Class_ values from the _Mesh_ component. You can also completely remove the folder **Content/Characters**.
+> If you only need the first-person view always:
+> 1. Set **IsFirstPerson?** to true.
+> 2. Clear out the _Skeletal Mesh Asset_ and _Anim Class_ values from the _Mesh_ component.
+> 3. As a bonus, you can completely remove the folder **Content/Characters**.
+> 4. You can also remove _IA_ToggleFirstPerson_'s entry from _IM_WalkingPawn_ under _Content > Input_ and remove its handling from **BP_WalkingPawn's Input Graph.**
 
 # 2. Input
 
@@ -141,3 +145,6 @@ As an example, check out **BP_InteractableSample** which are the floating, rotat
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-9.png" width="800">
 
 To make new interactables for your project, all you need to do is create an actor blueprint and add the I_Interactable interface to it. (OnInteract event dispatcher is optional.)
+
+> [!NOTE]
+> If your experience does not have any interactables, it's recommended to hide the "Interact" button guide from the controls guide widget so that players aren't misled by it. To do that, simply remove _IA_Interact_'s entry from your pawn's input mapping file. For example, if you're using the floating pawn, its input mapping file is _Content > Input > IM_FloatingPawn_. Additionally, you can also delete the **PointerImage** from **W_HUD** if you want.
