@@ -65,9 +65,10 @@ Zip this entire folder and prepare a download link.
 # Upload Process
 
 Phew! Now you are ready to upload!
-1. Head over to https://80.lv/cloud-experience
-2. Fill out the form.
-3. Sit back and relax, we’ll get back to you!
+1. Make sure the build .EXE works on your machine
+2. Head over to https://80.lv/cloud-experience
+3. Fill out the form.
+4. Sit back and relax, we’ll get back to you!
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-5.png" width="800">
 
