@@ -147,4 +147,6 @@ As an example, check out **BP_InteractableSample** which are the floating, rotat
 To make new interactables for your project, all you need to do is create an actor blueprint and add the I_Interactable interface to it. (OnInteract event dispatcher is optional.)
 
 > [!NOTE]
-> If your experience does not have any interactables, it's recommended to hide the "Interact" button guide from the controls guide widget so that players aren't misled by it. To do that, simply remove _IA_Interact_'s entry from your pawn's input mapping file. For example, if you're using the floating pawn, its input mapping file is _Content > Input > IM_FloatingPawn_. Additionally, you can also delete the **PointerImage** from **W_HUD** if you want.
+> If your experience does not have any interactables, it's recommended to hide the "Interact" button guide from the controls guide widget so that players aren't misled by it. To do that, simply remove _IA_Interact_'s entry from your pawn's input mapping file. (For example, if you're using the floating pawn, its input mapping file is _Content > Input > IM_FloatingPawn_.) The guide widget will update automatically.
+> 
+> Additionally, you can also delete the **PointerImage** from **W_HUD** if you want.
