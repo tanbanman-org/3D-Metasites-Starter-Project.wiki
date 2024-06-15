@@ -11,6 +11,9 @@ It is highly recommended to use the [starter project](https://github.com/80lv/3D
 
 # Build
 
+> [!WARNING]
+> **Should be created in Unreal Engine 5.3 or 5.4 only.** Read more [here](https://github.com/80lv/3D-Metasites-Starter-Project/wiki/3D-Metasites-Starter-Project#setup).
+
 1. .EXE build for 64-bit Windows, supporting full screen mode. Ensure it’s a **“Shipping”** build (and not “Development” etc.)
 
 > <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-7.png" width="600">
