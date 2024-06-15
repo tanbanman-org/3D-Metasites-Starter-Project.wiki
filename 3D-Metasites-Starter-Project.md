@@ -14,7 +14,7 @@ You can play through the demo level on the [80 Level cloud](https://80.lv/cgs/3d
 # Setup
 > [!WARNING]
 > There is a breaking change in Unreal 5.3 regarding input handling. Please make sure to download the correct version of the project matching your Unreal version.
-- For Unreal version 5.0 - 5.2, grab the project here: https://github.com/80lv/3D-Metasites-Starter-Project
+- For Unreal version 5.0 - 5.2, grab the project here: https://github.com/80lv/3D-Metasites-Starter-Project/tree/version/5.0-5.2
 - For Unreal version 5.3, grab the project here: https://github.com/80lv/3D-Metasites-Starter-Project/tree/version/5.3
 
 Go to the "Code" button dropdown, and clone or download it.
