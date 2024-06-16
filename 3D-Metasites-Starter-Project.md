@@ -25,11 +25,11 @@ In case you already have a completed project, it's super easy to integrate your 
 1. Open the project in Unreal Engine 5.1.
 2. Head over to **Content > Levels** and right-click on **MainLevel.** Select **Asset Actions > Migrate...**
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-1.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-1-migrate.png" width="800">
 
 3. Make sure everything under the Game folder is selected, and nothing under the Engine folder. Click OK.
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-2.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-2-migrate2.png" width="800">
 
 4. Browse to your experience and select the **Content** folder. Bear in mind, the migrate tool will replicate this project's folder structure in your project, which means folders with the same name will get merged. So, if your project already has a folder named **Blueprints**, this project's **Blueprints** assets will also get added to it. This is usually okay.
 5. You are now ready to use the starter project in your experience!
@@ -37,11 +37,11 @@ In case you already have a completed project, it's super easy to integrate your 
 # Get Started
 1. Head over to **Project Settings.**
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-3.png" width="600">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-3-project-settings.png" width="600">
 
 2. Under **Maps & Modes**, set the **Default GameMode** as **GM_StarterProject**. You'll see that a bunch of details below get auto-filled, especially the **Default Pawn Class** and **Player Controller Class** which are our custom classes (blueprints).
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-4.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-4-mapsnmodes.png" width="800">
 
 3. Open your level and make sure it has a **PlayerStart** component. Hit play. You should be able to walk around the level now, and check controls on the bottom-left of the screen.
 
@@ -64,7 +64,7 @@ Let's take a brief look at each of these. It'll be helpful if you open them in U
 > [!NOTE]
 > Input handling in the player controller and all players is housed under the Input Graph. Other functionality is spread across the Event Graph and functions.
 >
-> <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-5.png" width="300">
+> <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-5-eventgraph.png" width="300">
 
 ## BP_PawnController
 
@@ -91,11 +91,11 @@ This is the simplest kind of pawn with minimal extra functionality.
 
 In the **Event Graph**, we implement the **SetupPlayer** event to add the input context **IM_FloatingPawn** to *enable* inputs like walking, sprinting, looking, interacting, although their *processing* is left to BP_PawnController. We also implement **SetMoveSpeed** to pass on the movement speed to the appropriate *Movement Component*. You can see the functionality for all interface events under **Interfaces** section.
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-6.png" width="300">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-6-pawninterface.png" width="300">
 
 Also, there's a SpringArm component (with a Camera) that adds a small smoothing lag to the movement. If you don't want it, you can turn it off.
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-7.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-7-springarm.png" width="800">
 
 ## BP_WalkingPawn
 
@@ -117,9 +117,9 @@ In the **Input Graph**, we process the jump input, which is specific only to thi
 
 All the input config is housed under the folder **Input**. According to the new [Enhanced Input system](https://docs.unrealengine.com/5.0/en-US/enhanced-input-in-unreal-engine/) introduced from Unreal 5.0, we have split the config in Input Actions and Input Mappings. There are 3 input mappings: 1 for each player and 1 for admin controls, which contain input actions corresponding to everything a player can do.
 
-Each entry in an input mapping corresponds to an input action and is set as *player mappable* for it to show up in the guide menu. In addition, it's also given a human-readable *Display Name* and a *Display Category*.
+Each entry in an input mapping corresponds to an input action and the *Player Mappable Key Settings* are set to the experimental one for it to show up in the guide menu. In addition, it's also given a human-readable *Display Name* and a *Display Category*.
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-8.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-8-input.png" width="800">
 
 This category should match one of the categories stored in the variable **InputCategoriesOrdered** in **BP_PawnController**. If you're adding a new category (for a new or old input action), add it to the variable too.
 
@@ -145,7 +145,7 @@ All interactable actors need to implement the interface **I_Interactable**, whic
 
 As an example, check out **BP_InteractableSample** which are the floating, rotating buttons for doors. It implements the interface events in **Event Graph**, and also contains an *event dispatcher* **OnInteract**. It enables you to add an external "response" to the interaction trigger. This is what allows the doors to be opened with these buttons are clicked on.
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-9.png" width="800">
+<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-9-interactable.png" width="800">
 
 To make new interactables for your project, all you need to do is create an actor blueprint and add the I_Interactable interface to it. (OnInteract event dispatcher is optional.)
 
