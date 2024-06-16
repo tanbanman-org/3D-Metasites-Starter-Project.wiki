@@ -124,7 +124,7 @@ Each entry in an input mapping corresponds to an input action and the *Player Ma
 This category should match one of the categories stored in the variable **InputCategoriesOrdered** in **BP_PawnController**. If you're adding a new category (for a new or old input action), add it to the variable too.
 
 > [!IMPORTANT]
-> This template does not support player remapping of keys. Even though we use the flag Is *Player Mappable*, it is only for display purposes. If you need player remapping, you'll need to add the functionality yourself.
+> This template does not support player remapping of keys. Even though we use *Player Mappable Key Settings*, it is only for display purposes. If you need player remapping, you'll need to add the functionality yourself.
 
 # 3. HUD
 
