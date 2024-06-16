@@ -22,7 +22,7 @@ Open the project. You can now start creating your experience. Import assets, mak
 
 ## Existing project
 In case you already have a completed project, it's super easy to integrate your experience with this project:
-1. Open the project in Unreal Engine 5.1.
+1. Open the project in **Unreal Engine 5.3**.
 2. Head over to **Content > Levels** and right-click on **MainLevel.** Select **Asset Actions > Migrate...**
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-1-migrate.png" width="800">
