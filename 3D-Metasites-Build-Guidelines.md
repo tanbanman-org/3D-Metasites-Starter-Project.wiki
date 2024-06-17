@@ -37,7 +37,7 @@ In **Edit > Plugins**, ensure you’ve disabled any plugins your project doesn�
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-1-plugins.png" width="800">
 
 > [!IMPORTANT]
-> If you're using any marketplace plugins that are not from Epic, then you'll need to [copy those over to include in your project](https://forums.unrealengine.com/t/source-control-and-plugins/425739/2):
+> If you're using any marketplace plugins, then you'll need to [copy those over to include in your project](https://forums.unrealengine.com/t/source-control-and-plugins/425739/2):
 > 1. By default, they get stored under the ***Plugins*** folder in your engine's installation folder. For example, `<path_to>\UE_5.3\Engine\Plugins`.
 > 2. Find the folders for your plugins and copy them.
 > 3. Paste them into the ***Plugins*** folder in your project. (You may need to create this folder.)
@@ -46,7 +46,7 @@ Once you’ve tested the build and are happy with it, create a new folder called
 1. ***Config*** folder from your project
 2. ***Content*** folder from your project
 3. The ***.uproject*** file for your project
-4. If you're using any marketplace plugins that are not from Epic, then the ***Plugins*** folder from your project you created earlier.
+4. If you're using any marketplace plugins, then the ***Plugins*** folder from your project you created earlier.
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-2-project-folder.png" width="800">
 
