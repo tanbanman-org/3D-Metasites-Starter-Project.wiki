@@ -13,7 +13,9 @@ You can play through the demo level on the [80 Level cloud](https://80.lv/cgs/3d
 
 # Setup
 > [!NOTE]
-> To keep your metasites best-supported with our cloud, this template is only targeted at the latest version of Unreal Engine. For now, we're supporting Unreal Engine 5.3, but we'll soon be switching exclusively to 5.4.
+> To keep your metasites best-supported with our cloud, this template is only targeted at the latest version of Unreal Engine. To verify the currently-supported version, check in either of these places:
+> 1. The branch name on the main page. For example, if it says "`version/5.4`", then 5.4 is the current version. OR
+> 2. `EngineAssociation` field in the `StarterProject80lv.uproject` file.
 
 Go to the "Code" button dropdown, and clone or download it.
 
