@@ -20,7 +20,7 @@ Create a new folder for your submission and get ready to fill it with these mate
 # Your Unreal project
 
 > [!WARNING]
-> **Should be created in Unreal Engine 5.3 or 5.4 only.** Read more [here](https://github.com/80lv/3D-Metasites-Starter-Project/wiki/3D-Metasites-Starter-Project#setup).
+> **Should be created in latest version of Unreal Engine only.** More guidelines [here](https://github.com/80lv/3D-Metasites-Starter-Project/wiki/3D-Metasites-Starter-Project#setup).
 
 We ensure your core vision isn't impacted and make small enhancements to set up compatibilty with our services and ecosystem.
 
