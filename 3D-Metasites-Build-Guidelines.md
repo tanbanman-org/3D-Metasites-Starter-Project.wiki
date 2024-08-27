@@ -71,7 +71,7 @@ Move ***Media*** folder into your submission folder.
 
 # Build (optional)
 
-We use the build to ensure your core experience is retained. We need an .exe build for 64-bit Windows, supporting full screen mode. Ensure it’s a **“Shipping”** build (and not “Development” etc.)
+We use the build to ensure your core experience is retained. We need an .exe build for 64-bit Windows, supporting full screen mode and less than 100 GB. Ensure it’s a **“Shipping”** build (and not “Development” etc.)
 
 > <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-4-shipping.png" width="600">
 
