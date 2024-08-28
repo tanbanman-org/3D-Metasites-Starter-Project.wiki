@@ -2,10 +2,8 @@ Outlined below are some details about 80 Level's cloud that hosts all your metas
 
 # Cloud specifications?
 We provide a range of servers to cater to every project's need.
-1. 4 vCPU and 4 GB Radeon RX 5600/5700
-2. 8 vCPU and 8 GB Radeon RX 5600/5700
-3. 4 vCPUs and 8 GB GeForce 1660 GTX
-4. 8 vCPUs and 16 GB GeForce 1660 GTX
+1. 4 vCPU and 16 GB RAM (Nvidia GTX 1660/AMD Radeon RX 5600 XT)
+2. 8 vCPU and 32 GB RAM (Nvidia RTX 3080/AMD Radeon RX 6900 XT)
 
 # Minimum specifications required for players?
 Since all the playing happens in the player's browser, our cloud doesn't have many requirements, except the following for an optimal player experience:
