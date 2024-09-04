@@ -13,7 +13,7 @@ Since all the playing happens in the player's browser, our cloud doesn't have ma
 2. Intel Core i5 
 3. 1 GB RAM
 4. Latest version of your browser
-5. Latest version of GPU Driver on Nvidia/AMD
+5. Latest version of GPU Driver on NVIDIA/AMD
 
 # Maximum simultaneous players per metasite?
 Right now, we have a capacity of nearly 200 CCU (concurrent users).
