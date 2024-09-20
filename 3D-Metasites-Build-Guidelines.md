@@ -104,8 +104,6 @@ Phew! Now you are ready to upload!
 3. Fill it out.
 4. Sit back and relax, we’ll get back to you!
 
-<img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-7-upload-form.png" width="800">
-
 # Legal Agreement
 
 Once we receive your submission, you will receive a legal agreement from us. You need to sign it and send it to us so we can begin uploading your work to the cloud.
