@@ -1,4 +1,4 @@
-This project is a good starting point for your experiences that are to be published to 80 Level 3D Metasites. It is built in Unreal Engine 5.1 and comes bundled with the following goodies:
+This project is a good starting point for your experiences that are to be published to 80 Level 3D Metasites. It is built in Unreal Engine 5.4 and comes bundled with the following goodies:
 1. 2 types of player pawns: Walking pawn and flying pawn
 2. Basic HUD with pointer and controls menu
 3. Screen-pointer click-based interactables
@@ -24,7 +24,7 @@ Open the project. You can now start creating your experience. Import assets, mak
 
 ## Existing project
 In case you already have a completed project, it's super easy to integrate your experience with this project:
-1. Open the project in **Unreal Engine 5.3**.
+1. Open the project in **Unreal Engine 5.4**.
 2. Head over to **Content > Levels** and right-click on **MainLevel.** Select **Asset Actions > Migrate...**
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/starter-1-migrate.png" width="800">
