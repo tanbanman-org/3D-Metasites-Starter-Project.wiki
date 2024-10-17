@@ -35,6 +35,7 @@ In **Edit > Plugins**, ensure you’ve disabled any plugins your project doesn�
 > If you disable any plugins, restart your project and create a build to ensure everything still works well. To know how to create a build, go [here](#build). If something is broken, re-enable some of the plugin(s) you disabled and try again.
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-1-plugins.png" width="800">
+<br><br>
 
 > [!IMPORTANT]
 > If you're using any marketplace plugins, then you'll need to [copy those over to include in your project](https://forums.unrealengine.com/t/source-control-and-plugins/425739/2):
@@ -50,7 +51,7 @@ Once you’ve tested the build and are happy with it, create a new folder called
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-2-project-folder.png" width="800">
 
-Move ***Project*** folder into your submission folder.
+<br>Move ***Project*** folder into your submission folder.
 
 # Artist info and Media files
 
@@ -67,7 +68,7 @@ All these files and folders should be inside a folder named ***Media***. Example
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-3-media-folder.png" width="800">
 
-Move ***Media*** folder into your submission folder.
+<br>Move ***Media*** folder into your submission folder.
 
 # Build (optional)
 
@@ -82,8 +83,10 @@ We use the build to ensure your core experience is retained. We need an .exe bui
 Please note that by default, the build .exe will be contained in a folder named ***Windows***. Example:
 
 <img src="https://github.com/80lv/3D-Metasites-Starter-Project/blob/docs/Images/guidelines-5-build-folder.png" width="800">
+<br><br>
 
-Rename this folder from ***Windows*** to ***Build***. Move ***Build*** folder into your submission folder.
+> [!WARNING]
+> Rename this folder from ***Windows*** to ***80lvl_<your_game_name>***. This is **required** for our systems to process your game correctly. For example, if your game name is "Silent Town", rename the Windows folder as "80lvl_SilentTown".
 
 # Final Folder
 
