@@ -86,7 +86,7 @@ Please note that by default, the build .exe will be contained in a folder named 
 <br><br>
 
 > [!WARNING]
-> Rename this folder from ***Windows*** to ***80lvl_<your_game_name>***. This is **required** for our systems to process your game correctly. For example, if your game name is "Silent Town", rename the Windows folder as "80lvl_SilentTown".
+> Rename this folder from ***Windows*** to ***80lv_<your_game_name>***. This is **required** for our systems to process your game correctly. For example, if your game name is "Silent Town", rename the Windows folder as "80lv_SilentTown".
 
 # Final Folder
 
