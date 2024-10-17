@@ -120,8 +120,8 @@ It is important to keep the executable size as small as possible to crank out th
     1. Size Map: https://dev.epicgames.com/community/learning/courses/zRn/working-with-assets-in-unreal-engine/r4y7/unreal-engine-size-map
     2. Reference Viewer: https://dev.epicgames.com/community/learning/courses/zRn/working-with-assets-in-unreal-engine/b8Ln/unreal-engine-reference-viewer
 
-    > [!NOTE]
-    > Packaging your game does already remove assets not being used in your level. However, these tools are still a good way to get an early warning of large and potentially useless assets.
+> [!NOTE]
+> Packaging your game does already remove assets not being used in your level. However, these tools are still a good way to get an early warning of large and potentially useless assets.
 
 3. Another way to reduce the build size is to “migrate” your final levels to a blank project. This way, assets used only by old, unused levels get stripped out. https://forums.unrealengine.com/t/how-to-include-only-used-assets-in-your-package/278247
 4. (ADVANCED ONLY) Unreal boasts of a huge array of tools to help us monitor (profile) the performance of our project. The full list can be found here: https://docs.unrealengine.com/4.27/en-US/TestingAndOptimization/PerformanceAndProfiling/
