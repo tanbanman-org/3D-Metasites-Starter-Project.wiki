@@ -13,7 +13,7 @@ It is highly recommended to use the [starter project](https://github.com/80lv/3D
 We'll need 3 materials for a successful upload:
 1. Your Unreal project
 2. Your info and media files for your landing page
-3. Your build (optional)
+3. Your build
 
 Create a new folder for your submission and get ready to fill it with these materials as described below.
 
@@ -70,7 +70,7 @@ All these files and folders should be inside a folder named ***Media***. Example
 
 <br>Move ***Media*** folder into your submission folder.
 
-# Build (optional)
+# Build
 
 We use the build to ensure your core experience is retained. We need an .exe build for 64-bit Windows, supporting full screen mode and less than 100 GB in size. Ensure it’s a **“Shipping”** build (and not “Development” etc.)
 
@@ -93,7 +93,7 @@ Please note that by default, the build .exe will be contained in a folder named 
 At the end, the final shareable zip should contain 3 folders:
 1. ***Project*** folder
 1. ***Media*** folder
-2. ***Build*** folder (optional)
+2. ***Build*** folder
 
 Zip this entire folder and prepare a download link.
 
